@@ -75,7 +75,7 @@ I'm a final-year B.Tech Information Technology student passionate about software
 
 <div align="center">
 
-<img src="https://placehold.co/1000x420/0F172A/38BDF8?text=ACADEX%20%7C%20STUDENT%20INFORMATION%20SYSTEM" width="100%" alt="Acadex project thumbnail"/>
+
 
 </div>
 
@@ -99,7 +99,7 @@ I'm a final-year B.Tech Information Technology student passionate about software
 
 <div align="center">
 
-<img src="https://placehold.co/1000x420/111827/22D3EE?text=TRACKNET%20%7C%20AI%20VEHICLE%20TRACKING" width="100%" alt="TrackNet project thumbnail"/>
+
 
 </div>
 
@@ -122,7 +122,6 @@ I'm a final-year B.Tech Information Technology student passionate about software
 
 <div align="center">
 
-<img src="https://placehold.co/1000x420/172554/67E8F9?text=AI%20PREDICTIVE%20MAINTENANCE%20%7C%20INDUSTRIAL%20MONITORING" width="100%" alt="Predictive maintenance project thumbnail"/>
 
 </div>
 
